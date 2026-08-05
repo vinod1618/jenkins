@@ -10,6 +10,7 @@ pipeline {
                     script{
                         sh """
                             echo "Building"
+                            exit 1
 
                         """
                     }
@@ -42,6 +43,12 @@ pipeline {
     post { 
         always {     // Here always means even the pipeline is either success or failure it will run
             echo 'I will always say Hello again!'
+        }
+        success {
+            echo "Pipeline success"
+        }
+        failure {
+            echo "Pipeline failed"
         }
     }
 }
