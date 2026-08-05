@@ -7,6 +7,9 @@ pipeline {
     environment { 
         course = 'jenkins'
     }
+    options {
+        disableConcurrentBuilds()
+    }
     stages{
         stage('build') {
              steps{
