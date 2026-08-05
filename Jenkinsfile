@@ -38,4 +38,10 @@ pipeline {
             }// ...
         }
     }
+  // post build
+    post { 
+        always {     // Here always means even the pipeline is either success or failure it will run
+            echo 'I will always say Hello again!'
+        }
+    }
 }
