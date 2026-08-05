@@ -23,7 +23,7 @@ pipeline {
              steps{
                     script{
                         sh """
-                            echo "Building"
+                            echo "Building" 
                             echo $course
                             sleep 10
 
