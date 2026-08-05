@@ -9,6 +9,7 @@ pipeline {
     }
     options {
         disableConcurrentBuilds()
+        timeout(time: 5, unit: 'SECONDS')
     }
     stages{
         stage('build') {
@@ -17,7 +18,7 @@ pipeline {
                         sh """
                             echo "Building"
                             echo $course
-                            sleep 5
+                            sleep 10
 
                         """
                     }
